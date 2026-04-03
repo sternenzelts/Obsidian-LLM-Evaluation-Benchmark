@@ -2,7 +2,7 @@
 
 A professional, end-to-end evaluation system for Large Language Models (LLMs). This framework allows you to run complex evaluation tasks, compute performance metrics, and visualize results through a modern, interactive dashboard.
 
-![Dashboard Preview](file:///c:/Users/hp/LLM%20Eval/screenshots/Screenshot%202026-04-03%20191703.png)
+![Dashboard Preview](screenshots/Screenshot%202026-04-03%20191703.png)
 
 ---
 
