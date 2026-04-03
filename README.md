@@ -2,7 +2,7 @@
 
 A professional, end-to-end evaluation system for Large Language Models (LLMs). This framework allows you to run complex evaluation tasks, compute performance metrics, and visualize results through a modern, interactive dashboard.
 
-![Dashboard Preview](screenshots/Screenshot%202026-04-03%20191703.png)
+![Evaluation Report](screenshots/Screenshot%202026-04-03%20191604.png)
 
 ---
 
@@ -94,10 +94,31 @@ python manage.py clear
 
 ## 📊 Dashboard Visuals
 
-The dashboard provides deep insights into:
-- **Model Accuracy**: Performance across different task categories.
-- **Latency Analysis**: Token-to-response speed metrics.
-- **Detailed Outputs**: Inspect individual model responses and reasoning.
+The dashboard provides deep insights into your models' performance:
+
+### 📊 Performance Summary
+Comprehensive report showing top performers, cost efficiency, and accuracy leaders across all tasks.
+![Performance Summary](screenshots/Screenshot%202026-04-03%20191604.png)
+
+### 🧩 Strategy Comparison
+Side-by-side comparison of Zero-Shot, Few-Shot, Chain-of-Thought, and ReAct strategies.
+![Strategy Analysis](screenshots/Screenshot%202026-04-03%20191703.png)
+
+### 📈 Metrics & Visualization
+Interactive charts and radar maps for BLEU, SBERT, and Latency.
+![Comparison Charts](screenshots/Screenshot%202026-04-03%20191619.png)
+
+### 💰 Cost & Token Tracking
+Granular breakdown of token usage and estimated API expenditure.
+![Token Analysis](screenshots/Screenshot%202026-04-03%20191646.png)
+
+### 🎯 Task-Level Insights
+Deep dive into specific tasks like Summarization, QA, and Sentiment Analysis.
+![Task Insights](screenshots/Screenshot%202026-04-03%20191716.png)
+
+### 🖥️ Modern UI/UX
+A dark-mode, responsive interface built with performance and clarity in mind.
+![Main UI Context](screenshots/Screenshot%202026-04-03%20113128.png)
 
 ---
 
