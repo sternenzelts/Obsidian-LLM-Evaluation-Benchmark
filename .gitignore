@@ -1,0 +1,27 @@
+# Environment variables
+api.env
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+env/
+venv/
+ENV/
+
+# Results & Data
+results/
+eval-dashboard/public/results.json
+
+# Node.js
+node_modules/
+dist/
+.eslintcache
+
+# OS Files
+.DS_Store
+Thumbs.db
